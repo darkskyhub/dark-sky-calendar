@@ -1,4 +1,4 @@
-const CACHE = "dark-sky-calendar-v20261130b";
+const CACHE = "dark-sky-calendar-v20261130c";
 const CACHE_PREFIX = "dark-sky-calendar-"; // only ever touch this app's own caches
 
 const MONTHS = [
