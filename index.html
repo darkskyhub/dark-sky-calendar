@@ -27,4 +27,4 @@
     card.innerHTML = '<a href="/dark-sky-calendar/month/' + now.slug + '" class="block rounded-xl bg-bg-elevated p-5 no-underline shadow-[var(--shadow-border)] transition-[box-shadow] duration-200 hover:shadow-[var(--shadow-border-hover)] ring-1 ring-ring"><div class="flex items-baseline justify-between gap-3"><h3 class="font-display text-3xl text-fg">' + info.name + '</h3><span class="rounded-full bg-fg px-3 py-1 text-xs font-semibold tracking-[0.12em] text-accent-fg uppercase">This month</span></div><p class="mt-3 text-base text-fg">' + info.full + '</p><p class="text-base text-fg">' + info.neu + '</p><p class="mt-2 text-base text-muted">' + info.dark + '</p><p class="mt-3 text-sm text-subtle">' + info.planets + '</p></a>';
   }
 })();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register("/dark-sky-calendar/sw.js",{scope:"/dark-sky-calendar/"}).catch(function(){});}</script></body></html>

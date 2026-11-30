@@ -1,24 +1,38 @@
 {
   "name": "Coonabarabran Dark Sky Calendar",
   "short_name": "Calendar",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/dark-sky-calendar/",
+  "start_url": "/dark-sky-calendar/",
+  "scope": "/dark-sky-calendar/",
   "display": "standalone",
   "background_color": "#07090f",
   "theme_color": "#07090f",
+  "description": "Dark Sky Hub sky calendar for Coonabarabran: Full Moon, New Moon, Dark Nights and early-night planets by month.",
+  "lang": "en-AU",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "/dark-sky-calendar/pwa-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "/dark-sky-calendar/pwa-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/dark-sky-calendar/pwa-icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/dark-sky-calendar/pwa-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

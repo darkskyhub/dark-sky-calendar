@@ -1,4 +1,5 @@
-const CACHE = "dark-sky-calendar-v20261130a";
+const CACHE = "dark-sky-calendar-v20261130c";
+const CACHE_PREFIX = "dark-sky-calendar-"; // only ever touch this app's own caches
 
 const MONTHS = [
   "2026-09",
@@ -153,7 +154,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
 });
